@@ -1,3 +1,6 @@
+```mermaid
+
+
 %%{init: {"quadrantChart": {"chartWidth": 600, "chartHeight": 600}, "themeVariables": [{"quadrant1Fill": "#FFD580"}, {"quadrant2Fill": "#90EE90"}, {"quadrant3Fill": "#AED581"}, {"quadrant4Fill": "#FFEE58"},{ "fontSize": "44px", "fontFamily": "Courier"}]}}%%
 
 quadrantChart
@@ -14,3 +17,4 @@ quadrantChart
   Lack of competence : [0.7, 0.7]
   AI : [0.7, 0.4]
   Foreign and cheaper labour : [0.7, 0.2]
+```
