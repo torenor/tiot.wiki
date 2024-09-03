@@ -1,4 +1,6 @@
-See below, mermaid quadrant example
+# See below mermaid examples
+
+## mermaid [tiots.me mermaid articles](https://tiots.me/category/mermaid/)with colors
 
 ```mermaid
 
