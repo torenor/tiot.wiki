@@ -1,6 +1,6 @@
 # See below mermaid examples
 
-## mermaid [tiots.me mermaid articles](https://tiots.me/category/mermaid/)with colors
+## mermaid quadrant chart with colors - SWOT diagram
 
 ```mermaid
 
